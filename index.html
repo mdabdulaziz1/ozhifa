@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0b6b50">
+<meta name="description" content="সবার জন্য বিনামূল্যের দোয়া, দরুদ ও যিকিরের লাইব্রেরি।">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
 <title>Ozhifa – ওজিফা</title>
@@ -11,16 +12,17 @@
 :root{--green:#0b6b50;--deep:#084b3b;--mint:#eaf5ef;--gold:#d8b56d;--ink:#18332b;--muted:#64766e;--paper:#fbfaf6;--line:#e5eae5}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans Bengali",sans-serif}
 header{background:linear-gradient(135deg,var(--deep),var(--green));color:white;padding:24px 18px 30px;border-radius:0 0 26px 26px}
-.top{max-width:980px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px}
-.brand{font-size:25px;font-weight:750;letter-spacing:.2px}.brand small{display:block;font-size:12px;font-weight:450;opacity:.85;margin-top:2px}
+.top{max-width:1000px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font-size:25px;font-weight:750}.brand small{display:block;font-size:12px;font-weight:450;opacity:.85;margin-top:2px}
 .lang{border:1px solid #ffffff55;background:#ffffff18;color:white;border-radius:20px;padding:8px 12px;font-size:13px}
-.hero{max-width:980px;margin:25px auto 0}.eyebrow{font-size:12px;color:#dcefe6;letter-spacing:.6px}.hero h1{font-size:clamp(25px,5vw,37px);line-height:1.35;margin:8px 0}.hero p{color:#e0eee8;margin:0;font-size:14px}
-main{max-width:980px;margin:0 auto;padding:20px 16px 40px}.search{display:flex;gap:8px;margin-top:-2px}.search input{width:100%;border:1px solid var(--line);background:white;border-radius:14px;padding:14px 15px;font-size:15px;outline-color:var(--green)}
-.sectionhead{display:flex;justify-content:space-between;align-items:center;margin:25px 0 12px}.sectionhead h2{font-size:18px;margin:0}.sectionhead span{font-size:12px;color:var(--muted)}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.cat{background:white;border:1px solid var(--line);border-radius:16px;padding:15px 12px;text-align:left;cursor:pointer;color:var(--ink);min-height:100px}.cat b{display:block;font-size:15px;margin-top:8px}.cat small{color:var(--muted);font-size:12px}.symbol{display:inline-grid;place-items:center;width:35px;height:35px;border-radius:12px;background:var(--mint);color:var(--green);font-size:19px}
-.card{background:white;border:1px solid var(--line);border-radius:17px;padding:17px;margin:10px 0}.cardtop{display:flex;justify-content:space-between;align-items:center;gap:8px}.tag{font-size:11px;color:var(--green);background:var(--mint);padding:5px 9px;border-radius:20px}.arabic{font-family:"Noto Naskh Arabic","Amiri",serif;font-size:27px;line-height:1.9;text-align:right;margin:15px 0;color:#173f32}.translit{font-size:13px;color:#53665d;line-height:1.7}.meaning{font-size:14px;line-height:1.8;margin-top:8px}.source{font-size:11px;color:var(--muted);margin-top:10px}.actions{display:flex;gap:8px;margin-top:13px;flex-wrap:wrap}.actions button{border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 11px;color:var(--green);cursor:pointer}
-footer{text-align:center;color:var(--muted);font-size:12px;padding:18px 12px 30px}.empty{display:none;padding:20px;color:var(--muted);text-align:center}
-@media(min-width:680px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}.duas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.card{margin:0}}
+.hero{max-width:1000px;margin:25px auto 0}.eyebrow{font-size:12px;color:#dcefe6}.hero h1{font-size:clamp(25px,5vw,37px);line-height:1.35;margin:8px 0}.hero p{color:#e0eee8;margin:0;font-size:14px}
+main{max-width:1000px;margin:0 auto;padding:20px 16px 40px}.search input{width:100%;border:1px solid var(--line);background:white;border-radius:14px;padding:14px 15px;font-size:15px;outline-color:var(--green)}
+.sectionhead{display:flex;justify-content:space-between;align-items:center;margin:25px 0 12px;gap:10px}.sectionhead h2{font-size:18px;margin:0}.sectionhead span{font-size:12px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.cat{background:white;border:1px solid var(--line);border-radius:16px;padding:13px 12px;text-align:left;cursor:pointer;color:var(--ink);min-height:94px}.cat.active{border:2px solid var(--green);background:var(--mint)}.cat b{display:block;font-size:15px;margin-top:7px}.cat small{color:var(--muted);font-size:12px}.symbol{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:11px;background:var(--mint);color:var(--green);font-size:18px}
+.duas{display:grid;gap:12px}.card{background:white;border:1px solid var(--line);border-radius:17px;padding:17px}.cardtop{display:flex;justify-content:space-between;align-items:center;gap:8px}.tag{font-size:11px;color:var(--green);background:var(--mint);padding:5px 9px;border-radius:20px;white-space:nowrap}.arabic{font-family:"Noto Naskh Arabic","Amiri",serif;font-size:27px;line-height:2;text-align:right;margin:15px 0;color:#173f32}.translit{font-size:13px;color:#53665d;line-height:1.8}.meaning{font-size:14px;line-height:1.85;margin-top:8px}.source{font-size:12px;color:var(--muted);margin-top:12px;line-height:1.7}.source a{color:var(--green)}.actions{display:flex;gap:8px;margin-top:13px;flex-wrap:wrap}.actions button{border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 11px;color:var(--green);cursor:pointer}.actions button.saved{background:var(--mint);border-color:var(--green)}
+.empty{display:none;padding:20px;color:var(--muted);text-align:center}.notice{background:#fff8e9;border:1px solid #f0dfb8;border-radius:14px;padding:12px 14px;color:#69552e;font-size:12px;line-height:1.7;margin-top:18px}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:18px 12px 30px}
+@media(min-width:700px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}.duas{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
 <body>
@@ -36,63 +38,104 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:18px 12px 30p
   </div>
 </header>
 <main>
-  <div class="search"><input id="search" type="search" placeholder="দোয়া বা যিকির খুঁজুন… (যেমন: ইস্তিগফার)" aria-label="দোয়া খুঁজুন"></div>
-  <div class="sectionhead"><h2>আমলের বিভাগ</h2><span>সহজে বেছে নিন</span></div>
-  <div class="grid">
-    <button class="cat" data-filter="দৈনন্দিন"><span class="symbol">☀</span><b>দৈনন্দিন দোয়া</b><small>প্রতিদিনের প্রয়োজনীয় দোয়া</small></button>
-    <button class="cat" data-filter="যিকির"><span class="symbol">۞</span><b>যিকির ও তাসবিহ</b><small>আল্লাহর স্মরণ</small></button>
-    <button class="cat" data-filter="দরুদ"><span class="symbol">ﷺ</span><b>দরুদ শরিফ</b><small>নবীজি ﷺ-এর প্রতি সালাম</small></button>
-    <button class="cat" data-filter="ক্ষমা"><span class="symbol">♡</span><b>ইস্তিগফার</b><small>ক্ষমা প্রার্থনা</small></button>
+  <div class="search"><input id="search" type="search" placeholder="দোয়া বা যিকির খুঁজুন…" aria-label="দোয়া খুঁজুন"></div>
+  <div class="sectionhead"><h2>আমলের বিভাগ</h2><span>বিভাগ বেছে নিন</span></div>
+  <div class="grid" id="categories">
+    <button class="cat" data-filter="কুরআনের দোয়া"><span class="symbol">۞</span><b>কুরআনের দোয়া</b><small>কুরআনের আয়াত থেকে</small></button>
+    <button class="cat" data-filter="যিকির"><span class="symbol">☀</span><b>যিকির ও তাসবিহ</b><small>আল্লাহর স্মরণ</small></button>
+    <button class="cat" data-filter="দরুদ"><span class="symbol">ﷺ</span><b>দরুদ শরিফ</b><small>নবীজি ﷺ-এর প্রতি সালাত</small></button>
+    <button class="cat" data-filter="নবীজির দোয়া"><span class="symbol">♡</span><b>নবীজির দোয়া</b><small>হাদিসে বর্ণিত দোয়া</small></button>
   </div>
-  <div class="sectionhead"><h2 id="listTitle">আজকের নির্বাচিত যিকির</h2><span id="count">৪টি নমুনা</span></div>
+  <div class="sectionhead"><h2 id="listTitle">নির্বাচিত দোয়া ও যিকির</h2><span id="count">৯টি</span></div>
   <div class="duas" id="duaList">
-    <article class="card" data-category="যিকির" data-search="সুবহানাল্লাহ আলহামদুলিল্লাহ আল্লাহু আকবার তাসবিহ">
-      <div class="cardtop"><strong>আল্লাহর পবিত্রতা ও প্রশংসা</strong><span class="tag">যিকির</span></div>
-      <div class="arabic" lang="ar" dir="rtl">سُبْحَانَ اللَّهِ وَبِحَمْدِهِ</div>
-      <div class="translit">উচ্চারণ: সুবহানাল্লাহি ওয়া বিহামদিহি</div>
-      <div class="meaning">অর্থ: আল্লাহ পবিত্র এবং সকল প্রশংসা তাঁরই।</div>
-      <div class="source">সহিহ বুখারি ও সহিহ মুসলিমে বর্ণিত যিকির।</div>
-      <div class="actions"><button type="button" class="copy">কপি করুন</button></div>
-    </article>
-    <article class="card" data-category="ক্ষমা" data-search="আস্তাগফিরুল্লাহ ইস্তিগফার ক্ষমা">
-      <div class="cardtop"><strong>ইস্তিগফার</strong><span class="tag">ক্ষমা</span></div>
-      <div class="arabic" lang="ar" dir="rtl">أَسْتَغْفِرُ اللَّهَ</div>
-      <div class="translit">উচ্চারণ: আস্তাগফিরুল্লাহ</div>
-      <div class="meaning">অর্থ: আমি আল্লাহর কাছে ক্ষমা প্রার্থনা করছি।</div>
-      <div class="source">ইস্তিগফারের প্রচলিত সংক্ষিপ্ত বাক্য।</div>
-      <div class="actions"><button type="button" class="copy">কপি করুন</button></div>
-    </article>
-    <article class="card" data-category="যিকির" data-search="লা ইলাহা ইল্লাল্লাহ তাওহিদ">
-      <div class="cardtop"><strong>তাওহিদের কালিমা</strong><span class="tag">যিকির</span></div>
-      <div class="arabic" lang="ar" dir="rtl">لَا إِلَٰهَ إِلَّا اللَّهُ</div>
-      <div class="translit">উচ্চারণ: লা ইলাহা ইল্লাল্লাহ</div>
-      <div class="meaning">অর্থ: আল্লাহ ছাড়া কোনো সত্য উপাস্য নেই।</div>
-      <div class="source">কুরআনের তাওহিদের শিক্ষার সঙ্গে সামঞ্জস্যপূর্ণ বাক্য।</div>
-      <div class="actions"><button type="button" class="copy">কপি করুন</button></div>
-    </article>
-    <article class="card" data-category="দৈনন্দিন" data-search="রাব্বি যিদনি ইলমা জ্ঞান">
-      <div class="cardtop"><strong>জ্ঞান বৃদ্ধির দোয়া</strong><span class="tag">দৈনন্দিন</span></div>
+    <article class="card" data-category="কুরআনের দোয়া" data-search="রাব্বি যিদনি ইলমা জ্ঞান বৃদ্ধি শিক্ষা">
+      <div class="cardtop"><strong>জ্ঞান বৃদ্ধির দোয়া</strong><span class="tag">কুরআনের দোয়া</span></div>
       <div class="arabic" lang="ar" dir="rtl">رَبِّ زِدْنِي عِلْمًا</div>
-      <div class="translit">উচ্চারণ: রাব্বি যিদনি ইলমা</div>
+      <div class="translit">বাংলা উচ্চারণ: রাব্বি যিদনী ইলমা</div>
       <div class="meaning">অর্থ: হে আমার প্রতিপালক, আমার জ্ঞান বৃদ্ধি করে দিন।</div>
-      <div class="source">সূরা ত্ব-হা, ২০:১১৪।</div>
-      <div class="actions"><button type="button" class="copy">কপি করুন</button></div>
+      <div class="source">সূত্র: আল-কুরআন, সূরা ত্ব-হা ২০:১১৪। <a href="https://quran.com/20/114" target="_blank" rel="noopener">আয়াত দেখুন</a></div>
+      <div class="actions"><button class="copy" type="button">কপি করুন</button><button class="fav" type="button">♡ পছন্দে রাখুন</button></div>
+    </article>
+    <article class="card" data-category="কুরআনের দোয়া" data-search="রাব্বানা আতিনা দুনিয়া আখিরাত জাহান্নাম কল্যাণ">
+      <div class="cardtop"><strong>দুনিয়া ও আখিরাতের কল্যাণের দোয়া</strong><span class="tag">কুরআনের দোয়া</span></div>
+      <div class="arabic" lang="ar" dir="rtl">رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ</div>
+      <div class="translit">বাংলা উচ্চারণ: রাব্বানা আতিনা ফিদ্দুনইয়া হাসানাতাঁও ওয়া ফিল আখিরাতি হাসানাতাঁও ওয়া কিনা আযাবান নার।</div>
+      <div class="meaning">অর্থ: হে আমাদের প্রতিপালক! আমাদের দুনিয়াতে কল্যাণ দিন, আখিরাতেও কল্যাণ দিন এবং আমাদের আগুনের শাস্তি থেকে রক্ষা করুন।</div>
+      <div class="source">সূত্র: আল-কুরআন, সূরা আল-বাকারা ২:২০১। <a href="https://quran.com/2/201" target="_blank" rel="noopener">আয়াত দেখুন</a></div>
+      <div class="actions"><button class="copy" type="button">কপি করুন</button><button class="fav" type="button">♡ পছন্দে রাখুন</button></div>
+    </article>
+    <article class="card" data-category="কুরআনের দোয়া" data-search="লা ইলাহা ইল্লা আনতা সুবহানাকা ইন্নি কুনতু মিনাজ জালিমিন ইউনুস বিপদ">
+      <div class="cardtop"><strong>ইউনুস (আ.)-এর দোয়া</strong><span class="tag">কুরআনের দোয়া</span></div>
+      <div class="arabic" lang="ar" dir="rtl">لَا إِلَٰهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ</div>
+      <div class="translit">বাংলা উচ্চারণ: লা ইলাহা ইল্লা আনতা সুবহানাকা ইন্নি কুনতু মিনাজ জালিমীন।</div>
+      <div class="meaning">অর্থ: আপনি ছাড়া কোনো সত্য উপাস্য নেই। আপনি পবিত্র; নিশ্চয়ই আমি জালিমদের অন্তর্ভুক্ত ছিলাম।</div>
+      <div class="source">সূত্র: আল-কুরআন, সূরা আল-আম্বিয়া ২১:৮৭। <a href="https://quran.com/21/87" target="_blank" rel="noopener">আয়াত দেখুন</a></div>
+      <div class="actions"><button class="copy" type="button">কপি করুন</button><button class="fav" type="button">♡ পছন্দে রাখুন</button></div>
+    </article>
+    <article class="card" data-category="কুরআনের দোয়া" data-search="রাব্বির হামহুমা কামা রব্বায়ানি সাগিরা বাবা মা পিতা মাতা">
+      <div class="cardtop"><strong>মা-বাবার জন্য দোয়া</strong><span class="tag">কুরআনের দোয়া</span></div>
+      <div class="arabic" lang="ar" dir="rtl">رَبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا</div>
+      <div class="translit">বাংলা উচ্চারণ: রাব্বির হামহুমা কামা রব্বায়ানি সাগীরা।</div>
+      <div class="meaning">অর্থ: হে আমার প্রতিপালক! তাঁদের উভয়ের প্রতি দয়া করুন, যেমন তাঁরা শৈশবে আমাকে লালন-পালন করেছেন।</div>
+      <div class="source">সূত্র: আল-কুরআন, সূরা আল-ইসরা ১৭:২৪। <a href="https://quran.com/17/24" target="_blank" rel="noopener">আয়াত দেখুন</a></div>
+      <div class="actions"><button class="copy" type="button">কপি করুন</button><button class="fav" type="button">♡ পছন্দে রাখুন</button></div>
+    </article>
+    <article class="card" data-category="যিকির" data-search="সুবহানাল্লাহি ওয়া বিহামদিহি ১০০ বার তাসবিহ">
+      <div class="cardtop"><strong>তাসবিহ ও প্রশংসা</strong><span class="tag">যিকির</span></div>
+      <div class="arabic" lang="ar" dir="rtl">سُبْحَانَ اللَّهِ وَبِحَمْدِهِ</div>
+      <div class="translit">বাংলা উচ্চারণ: সুবহানাল্লাহি ওয়া বিহামদিহি।</div>
+      <div class="meaning">অর্থ: আল্লাহ পবিত্র, আর তাঁরই প্রশংসা। সহিহ বুখারির বর্ণনায় দিনে ১০০ বার বলার ফজিলত এসেছে।</div>
+      <div class="source">সূত্র: সহিহ আল-বুখারি ৬৪০৫। <a href="https://sunnah.com/bukhari:6405" target="_blank" rel="noopener">হাদিস দেখুন</a></div>
+      <div class="actions"><button class="copy" type="button">কপি করুন</button><button class="fav" type="button">♡ পছন্দে রাখুন</button></div>
+    </article>
+    <article class="card" data-category="যিকির" data-search="সুবহানাল্লাহিল আজিম সুবহানাল্লাহি ওয়া বিহামদিহি">
+      <div class="cardtop"><strong>দুটি প্রিয় যিকির</strong><span class="tag">যিকির</span></div>
+      <div class="arabic" lang="ar" dir="rtl">سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، سُبْحَانَ اللَّهِ الْعَظِيمِ</div>
+      <div class="translit">বাংলা উচ্চারণ: সুবহানাল্লাহি ওয়া বিহামদিহি, সুবহানাল্লাহিল আযীম।</div>
+      <div class="meaning">অর্থ: আল্লাহ পবিত্র এবং তাঁরই প্রশংসা; মহান আল্লাহ পবিত্র। হাদিসে এ দুটি বাক্য জিহ্বায় হালকা, আমলের পাল্লায় ভারী এবং রহমানের কাছে প্রিয় বলা হয়েছে।</div>
+      <div class="source">সূত্র: সহিহ বুখারি ৬৪০৬; রিয়াদুস সালিহীন ১৪০৮। <a href="https://sunnah.com/bukhari:6406" target="_blank" rel="noopener">হাদিস দেখুন</a></div>
+      <div class="actions"><button class="copy" type="button">কপি করুন</button><button class="fav" type="button">♡ পছন্দে রাখুন</button></div>
+    </article>
+    <article class="card" data-category="যিকির" data-search="লা ইলাহা ইল্লাল্লাহু ওয়াহদাহু লা শারিকা লাহু ১০০ বার">
+      <div class="cardtop"><strong>তাওহিদের যিকির</strong><span class="tag">যিকির</span></div>
+      <div class="arabic" lang="ar" dir="rtl">لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ</div>
+      <div class="translit">বাংলা উচ্চারণ: লা ইলাহা ইল্লাল্লাহু ওয়াহদাহু লা শারিকা লাহু, লাহুল মুলকু ওয়া লাহুল হামদু, ওয়া হুয়া আলা কুল্লি শাই’ইন কাদীর।</div>
+      <div class="meaning">অর্থ: আল্লাহ ছাড়া কোনো সত্য উপাস্য নেই; তিনি এক, তাঁর কোনো শরিক নেই। রাজত্ব তাঁরই, প্রশংসা তাঁরই এবং তিনি সবকিছুর ওপর ক্ষমতাবান। সহিহ বুখারিতে দিনে ১০০ বার বলার ফজিলত বর্ণিত হয়েছে।</div>
+      <div class="source">সূত্র: সহিহ আল-বুখারি ৬৪০৩; সহিহ মুসলিম ২৬৯১। <a href="https://sunnah.com/bukhari:6403" target="_blank" rel="noopener">হাদিস দেখুন</a></div>
+      <div class="actions"><button class="copy" type="button">কপি করুন</button><button class="fav" type="button">♡ পছন্দে রাখুন</button></div>
+    </article>
+    <article class="card" data-category="দরুদ" data-search="দরুদ ইব্রাহিম আল্লাহুম্মা সাল্লি আলা মুহাম্মাদ">
+      <div class="cardtop"><strong>দরুদে ইবরাহিম</strong><span class="tag">দরুদ</span></div>
+      <div class="arabic" lang="ar" dir="rtl">اللَّهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ وَعَلَىٰ آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَىٰ إِبْرَاهِيمَ وَعَلَىٰ آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ. اللَّهُمَّ بَارِكْ عَلَىٰ مُحَمَّدٍ وَعَلَىٰ آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَىٰ إِبْرَاهِيمَ وَعَلَىٰ آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ</div>
+      <div class="translit">বাংলা উচ্চারণ: আল্লাহুম্মা সাল্লি আলা মুহাম্মাদিওঁ ওয়া আলা আ-লি মুহাম্মাদ, কামা সাল্লাইতা আলা ইবরাহীমা ওয়া আলা আ-লি ইবরাহীমা, ইন্নাকা হামীদুম মাজীদ। আল্লাহুম্মা বারিক আলা মুহাম্মাদিওঁ ওয়া আলা আ-লি মুহাম্মাদ, কামা বারাকতা আলা ইবরাহীমা ওয়া আলা আ-লি ইবরাহীমা, ইন্নাকা হামীদুম মাজীদ।</div>
+      <div class="meaning">অর্থ: হে আল্লাহ! মুহাম্মদ ও তাঁর পরিবারবর্গের ওপর রহমত বর্ষণ করুন, যেমন ইবরাহিম ও তাঁর পরিবারবর্গের ওপর রহমত বর্ষণ করেছেন। নিশ্চয়ই আপনি প্রশংসিত, মহিমান্বিত। হে আল্লাহ! মুহাম্মদ ও তাঁর পরিবারবর্গের ওপর বরকত দিন, যেমন ইবরাহিম ও তাঁর পরিবারবর্গের ওপর বরকত দিয়েছেন। নিশ্চয়ই আপনি প্রশংসিত, মহিমান্বিত।</div>
+      <div class="source">সূত্র: সহিহ আল-বুখারি ৩৩৭০। <a href="https://sunnah.com/bukhari:3370" target="_blank" rel="noopener">হাদিস দেখুন</a></div>
+      <div class="actions"><button class="copy" type="button">কপি করুন</button><button class="fav" type="button">♡ পছন্দে রাখুন</button></div>
+    </article>
+    <article class="card" data-category="নবীজির দোয়া" data-search="আল্লাহুম্মা ইন্নি আউজুবিকা মিনাল হাম্মি ওয়াল হাযান দুশ্চিন্তা দুঃখ">
+      <div class="cardtop"><strong>দুশ্চিন্তা ও দুঃখ থেকে আশ্রয়ের দোয়া</strong><span class="tag">নবীজির দোয়া</span></div>
+      <div class="arabic" lang="ar" dir="rtl">اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْبُخْلِ وَالْجُبْنِ، وَغَلَبَةِ الرِّجَالِ</div>
+      <div class="translit">বাংলা উচ্চারণ: আল্লাহুম্মা ইন্নি আউযু বিকা মিনাল হাম্মি ওয়াল হাযানি, ওয়াল আজযি ওয়াল কাসালি, ওয়াল বুখলি ওয়াল জুবনি, ওয়া গালাবাতির রিজাল।</div>
+      <div class="meaning">অর্থ: হে আল্লাহ! আমি আপনার কাছে আশ্রয় চাই দুশ্চিন্তা ও দুঃখ থেকে, অক্ষমতা ও অলসতা থেকে, কৃপণতা ও কাপুরুষতা থেকে এবং মানুষের কাছে পরাভূত হওয়া থেকে।</div>
+      <div class="source">সূত্র: সুনান আন-নাসাঈ ৫৪৪৯; দারুসসালাম গ্রেডিং: সহিহ। <a href="https://sunnah.com/nasai:5449" target="_blank" rel="noopener">হাদিস দেখুন</a></div>
+      <div class="actions"><button class="copy" type="button">কপি করুন</button><button class="fav" type="button">♡ পছন্দে রাখুন</button></div>
     </article>
   </div>
   <div class="empty" id="empty">কোনো ফল পাওয়া যায়নি। অন্য শব্দ দিয়ে খুঁজুন।</div>
+  <div class="notice"><strong>যাচাই ও সতর্কতা:</strong> এখানে নির্বাচিত আয়াত ও হাদিসের সূত্র দেওয়া হয়েছে। বাংলা উচ্চারণ আরবি তিলাওয়াতের বিকল্প নয়; সম্ভব হলে আরবি দেখে/শুনে শুদ্ধভাবে পড়ুন। কোনো নির্দিষ্ট সংখ্যা বা বিশেষ ফজিলত সূত্র ছাড়া যোগ করা হবে না।</div>
 </main>
-<footer>Ozhifa – ওজিফা · জ্ঞান ও আমল সবার জন্য<br>প্রতিটি দোয়া/অনুবাদ প্রকাশের আগে নির্ভরযোগ্য সূত্রে যাচাই করুন।</footer>
+<footer>Ozhifa – ওজিফা · জ্ঞান ও আমল সবার জন্য<br>কনটেন্টের সূত্র কার্ডের ভেতরে দেওয়া আছে।</footer>
 <script>
 const search=document.getElementById('search'), cards=[...document.querySelectorAll('.card')], title=document.getElementById('listTitle'), count=document.getElementById('count'), empty=document.getElementById('empty');
 let filter='';
 function update(){const q=search.value.trim().toLowerCase();let n=0;cards.forEach(c=>{const ok=(!filter||c.dataset.category===filter)&&(!q||(c.innerText+' '+c.dataset.search).toLowerCase().includes(q));c.style.display=ok?'':'none';if(ok)n++});count.textContent=n+'টি দেখানো হচ্ছে';empty.style.display=n?'none':'block';}
 search.addEventListener('input',update);
-document.querySelectorAll('.cat').forEach(b=>b.addEventListener('click',()=>{filter=filter===b.dataset.filter?'':b.dataset.filter;title.textContent=filter?filter+' বিভাগ':'আজকের নির্বাচিত যিকির';update()}));
-document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',async()=>{const c=b.closest('.card');const t=c.querySelector('.arabic').innerText+'\n'+c.querySelector('.translit').innerText+'\n'+c.querySelector('.meaning').innerText;try{await navigator.clipboard.writeText(t);b.textContent='কপি হয়েছে ✓';setTimeout(()=>b.textContent='কপি করুন',1400)}catch{b.textContent='কপি করা যায়নি'}}));
-document.getElementById('languageBtn').addEventListener('click',()=>alert('ভাষা নির্বাচন পরবর্তী ধাপে যোগ করা হবে। আপাতত বাংলা নমুনা সংস্করণ।'));
-if ('serviceWorker' in navigator && location.protocol !== 'file:') {
-  window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(err => console.log('Offline setup:', err)));
-}
+document.querySelectorAll('.cat').forEach(b=>b.addEventListener('click',()=>{filter=filter===b.dataset.filter?'':b.dataset.filter;document.querySelectorAll('.cat').forEach(x=>x.classList.toggle('active',x.dataset.filter===filter));title.textContent=filter?filter+' বিভাগ':'নির্বাচিত দোয়া ও যিকির';update()}));
+document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',async()=>{const c=b.closest('.card');const t=c.querySelector('strong').innerText+'\n'+c.querySelector('.arabic').innerText+'\n'+c.querySelector('.translit').innerText+'\n'+c.querySelector('.meaning').innerText+'\n'+c.querySelector('.source').innerText;try{await navigator.clipboard.writeText(t);b.textContent='কপি হয়েছে ✓';setTimeout(()=>b.textContent='কপি করুন',1500)}catch{b.textContent='কপি করা যায়নি'}}));
+let favs=[];try{favs=JSON.parse(localStorage.getItem('ozhifa-favs')||'[]')}catch{}
+document.querySelectorAll('.fav').forEach((b,i)=>{const c=b.closest('.card'),key=c.dataset.search;if(favs.includes(key)){b.classList.add('saved');b.textContent='♥ পছন্দে আছে'}b.addEventListener('click',()=>{if(favs.includes(key)){favs=favs.filter(x=>x!==key);b.classList.remove('saved');b.textContent='♡ পছন্দে রাখুন'}else{favs.push(key);b.classList.add('saved');b.textContent='♥ পছন্দে আছে'}try{localStorage.setItem('ozhifa-favs',JSON.stringify(favs))}catch{}})});
+document.getElementById('languageBtn').addEventListener('click',()=>alert('অন্যান্য ভাষার অনুবাদ পরবর্তী ধাপে যোগ করা হবে। আপাতত বাংলা সংস্করণ।'));
+if('serviceWorker' in navigator && location.protocol!=='file:'){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(err=>console.log('Offline setup:',err)))}
 </script>
 </body>
 </html>
