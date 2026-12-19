@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b6b50">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<title>Ozhifa – ওজিফা</title>
+<style>
+:root{--green:#0b6b50;--deep:#084b3b;--mint:#eaf5ef;--gold:#d8b56d;--ink:#18332b;--muted:#64766e;--paper:#fbfaf6;--line:#e5eae5}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans Bengali",sans-serif}
+header{background:linear-gradient(135deg,var(--deep),var(--green));color:white;padding:24px 18px 30px;border-radius:0 0 26px 26px}
+.top{max-width:980px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font-size:25px;font-weight:750;letter-spacing:.2px}.brand small{display:block;font-size:12px;font-weight:450;opacity:.85;margin-top:2px}
+.lang{border:1px solid #ffffff55;background:#ffffff18;color:white;border-radius:20px;padding:8px 12px;font-size:13px}
+.hero{max-width:980px;margin:25px auto 0}.eyebrow{font-size:12px;color:#dcefe6;letter-spacing:.6px}.hero h1{font-size:clamp(25px,5vw,37px);line-height:1.35;margin:8px 0}.hero p{color:#e0eee8;margin:0;font-size:14px}
+main{max-width:980px;margin:0 auto;padding:20px 16px 40px}.search{display:flex;gap:8px;margin-top:-2px}.search input{width:100%;border:1px solid var(--line);background:white;border-radius:14px;padding:14px 15px;font-size:15px;outline-color:var(--green)}
+.sectionhead{display:flex;justify-content:space-between;align-items:center;margin:25px 0 12px}.sectionhead h2{font-size:18px;margin:0}.sectionhead span{font-size:12px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.cat{background:white;border:1px solid var(--line);border-radius:16px;padding:15px 12px;text-align:left;cursor:pointer;color:var(--ink);min-height:100px}.cat b{display:block;font-size:15px;margin-top:8px}.cat small{color:var(--muted);font-size:12px}.symbol{display:inline-grid;place-items:center;width:35px;height:35px;border-radius:12px;background:var(--mint);color:var(--green);font-size:19px}
+.card{background:white;border:1px solid var(--line);border-radius:17px;padding:17px;margin:10px 0}.cardtop{display:flex;justify-content:space-between;align-items:center;gap:8px}.tag{font-size:11px;color:var(--green);background:var(--mint);padding:5px 9px;border-radius:20px}.arabic{font-family:"Noto Naskh Arabic","Amiri",serif;font-size:27px;line-height:1.9;text-align:right;margin:15px 0;color:#173f32}.translit{font-size:13px;color:#53665d;line-height:1.7}.meaning{font-size:14px;line-height:1.8;margin-top:8px}.source{font-size:11px;color:var(--muted);margin-top:10px}.actions{display:flex;gap:8px;margin-top:13px;flex-wrap:wrap}.actions button{border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 11px;color:var(--green);cursor:pointer}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:18px 12px 30px}.empty{display:none;padding:20px;color:var(--muted);text-align:center}
+@media(min-width:680px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}.duas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.card{margin:0}}
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <div class="brand">☾ Ozhifa <small>ওজিফা · দোয়া, দরুদ ও যিকির</small></div>
+    <button class="lang" id="languageBtn" type="button">বাংলা ▾</button>
+  </div>
+  <div class="hero">
+    <div class="eyebrow">সবার জন্য বিনামূল্যের ইসলামিক লাইব্রেরি</div>
+    <h1>স্মরণে আল্লাহ,<br>প্রতিদিনের আমলে প্রশান্তি</h1>
+    <p>পড়ুন, বুঝুন, আমল করুন — সহজে, যেকোনো জায়গা থেকে।</p>
+  </div>
+</header>
+<main>
+  <div class="search"><input id="search" type="search" placeholder="দোয়া বা যিকির খুঁজুন… (যেমন: ইস্তিগফার)" aria-label="দোয়া খুঁজুন"></div>
+  <div class="sectionhead"><h2>আমলের বিভাগ</h2><span>সহজে বেছে নিন</span></div>
+  <div class="grid">
+    <button class="cat" data-filter="দৈনন্দিন"><span class="symbol">☀</span><b>দৈনন্দিন দোয়া</b><small>প্রতিদিনের প্রয়োজনীয় দোয়া</small></button>
+    <button class="cat" data-filter="যিকির"><span class="symbol">۞</span><b>যিকির ও তাসবিহ</b><small>আল্লাহর স্মরণ</small></button>
+    <button class="cat" data-filter="দরুদ"><span class="symbol">ﷺ</span><b>দরুদ শরিফ</b><small>নবীজি ﷺ-এর প্রতি সালাম</small></button>
+    <button class="cat" data-filter="ক্ষমা"><span class="symbol">♡</span><b>ইস্তিগফার</b><small>ক্ষমা প্রার্থনা</small></button>
+  </div>
+  <div class="sectionhead"><h2 id="listTitle">আজকের নির্বাচিত যিকির</h2><span id="count">৪টি নমুনা</span></div>
+  <div class="duas" id="duaList">
+    <article class="card" data-category="যিকির" data-search="সুবহানাল্লাহ আলহামদুলিল্লাহ আল্লাহু আকবার তাসবিহ">
+      <div class="cardtop"><strong>আল্লাহর পবিত্রতা ও প্রশংসা</strong><span class="tag">যিকির</span></div>
+      <div class="arabic" lang="ar" dir="rtl">سُبْحَانَ اللَّهِ وَبِحَمْدِهِ</div>
+      <div class="translit">উচ্চারণ: সুবহানাল্লাহি ওয়া বিহামদিহি</div>
+      <div class="meaning">অর্থ: আল্লাহ পবিত্র এবং সকল প্রশংসা তাঁরই।</div>
+      <div class="source">সহিহ বুখারি ও সহিহ মুসলিমে বর্ণিত যিকির।</div>
+      <div class="actions"><button type="button" class="copy">কপি করুন</button></div>
+    </article>
+    <article class="card" data-category="ক্ষমা" data-search="আস্তাগফিরুল্লাহ ইস্তিগফার ক্ষমা">
+      <div class="cardtop"><strong>ইস্তিগফার</strong><span class="tag">ক্ষমা</span></div>
+      <div class="arabic" lang="ar" dir="rtl">أَسْتَغْفِرُ اللَّهَ</div>
+      <div class="translit">উচ্চারণ: আস্তাগফিরুল্লাহ</div>
+      <div class="meaning">অর্থ: আমি আল্লাহর কাছে ক্ষমা প্রার্থনা করছি।</div>
+      <div class="source">ইস্তিগফারের প্রচলিত সংক্ষিপ্ত বাক্য।</div>
+      <div class="actions"><button type="button" class="copy">কপি করুন</button></div>
+    </article>
+    <article class="card" data-category="যিকির" data-search="লা ইলাহা ইল্লাল্লাহ তাওহিদ">
+      <div class="cardtop"><strong>তাওহিদের কালিমা</strong><span class="tag">যিকির</span></div>
+      <div class="arabic" lang="ar" dir="rtl">لَا إِلَٰهَ إِلَّا اللَّهُ</div>
+      <div class="translit">উচ্চারণ: লা ইলাহা ইল্লাল্লাহ</div>
+      <div class="meaning">অর্থ: আল্লাহ ছাড়া কোনো সত্য উপাস্য নেই।</div>
+      <div class="source">কুরআনের তাওহিদের শিক্ষার সঙ্গে সামঞ্জস্যপূর্ণ বাক্য।</div>
+      <div class="actions"><button type="button" class="copy">কপি করুন</button></div>
+    </article>
+    <article class="card" data-category="দৈনন্দিন" data-search="রাব্বি যিদনি ইলমা জ্ঞান">
+      <div class="cardtop"><strong>জ্ঞান বৃদ্ধির দোয়া</strong><span class="tag">দৈনন্দিন</span></div>
+      <div class="arabic" lang="ar" dir="rtl">رَبِّ زِدْنِي عِلْمًا</div>
+      <div class="translit">উচ্চারণ: রাব্বি যিদনি ইলমা</div>
+      <div class="meaning">অর্থ: হে আমার প্রতিপালক, আমার জ্ঞান বৃদ্ধি করে দিন।</div>
+      <div class="source">সূরা ত্ব-হা, ২০:১১৪।</div>
+      <div class="actions"><button type="button" class="copy">কপি করুন</button></div>
+    </article>
+  </div>
+  <div class="empty" id="empty">কোনো ফল পাওয়া যায়নি। অন্য শব্দ দিয়ে খুঁজুন।</div>
+</main>
+<footer>Ozhifa – ওজিফা · জ্ঞান ও আমল সবার জন্য<br>প্রতিটি দোয়া/অনুবাদ প্রকাশের আগে নির্ভরযোগ্য সূত্রে যাচাই করুন।</footer>
+<script>
+const search=document.getElementById('search'), cards=[...document.querySelectorAll('.card')], title=document.getElementById('listTitle'), count=document.getElementById('count'), empty=document.getElementById('empty');
+let filter='';
+function update(){const q=search.value.trim().toLowerCase();let n=0;cards.forEach(c=>{const ok=(!filter||c.dataset.category===filter)&&(!q||(c.innerText+' '+c.dataset.search).toLowerCase().includes(q));c.style.display=ok?'':'none';if(ok)n++});count.textContent=n+'টি দেখানো হচ্ছে';empty.style.display=n?'none':'block';}
+search.addEventListener('input',update);
+document.querySelectorAll('.cat').forEach(b=>b.addEventListener('click',()=>{filter=filter===b.dataset.filter?'':b.dataset.filter;title.textContent=filter?filter+' বিভাগ':'আজকের নির্বাচিত যিকির';update()}));
+document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',async()=>{const c=b.closest('.card');const t=c.querySelector('.arabic').innerText+'\n'+c.querySelector('.translit').innerText+'\n'+c.querySelector('.meaning').innerText;try{await navigator.clipboard.writeText(t);b.textContent='কপি হয়েছে ✓';setTimeout(()=>b.textContent='কপি করুন',1400)}catch{b.textContent='কপি করা যায়নি'}}));
+document.getElementById('languageBtn').addEventListener('click',()=>alert('ভাষা নির্বাচন পরবর্তী ধাপে যোগ করা হবে। আপাতত বাংলা নমুনা সংস্করণ।'));
+if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+  window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(err => console.log('Offline setup:', err)));
+}
+</script>
+</body>
+</html>
